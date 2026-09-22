@@ -19,23 +19,24 @@
 I'm **Yasho4867**. I design and build **high-performance AI systems, custom model architectures, and hardware-accelerated deep learning frameworks**. My work focuses on pushing the boundaries of transformer efficiency, low-bit precision training (FP4/FP8), and dynamic neural routing.
 
 * 🔬 **Current Focus**: Scaling dynamic exit routing, Gated Linear Attention (GLA), and MoE efficiency.
-* ⚡ **Hardware & Systems**: Deep integration with NVIDIA Transformer Engine, CUDA, Triton kernels, and Blackwell (SM100+) GPU capabilities.
-* 🛠️ **Core Expertise**: Distributed PyTorch, Custom Optimizer Design (GaLore / Centroid Steering), and Model Architecture Engineering.
+* ⚡ **Hardware & Systems**: Deep integration with NVIDIA Transformer Engine, CUDA, Triton kernels, and Blackwell (SM100+) / Ada GPU capabilities.
+* 🛠️ **Core Expertise**: Distributed PyTorch, 3-Tier Partitioned Optimizers (Muon / CentroidSteer / AdamW), Layer-Streaming Runtime, and Model Architecture Engineering.
 
 ---
 
 ### 🔥 Featured Spotlight Project
 
 <div align="center">
-  <h3>⚡ <a href="https://github.com/Yasho4867/triune-transformer">Triune Transformer</a></h3>
+  <h3>⚡ <a href="https://github.com/Yasho4867/triune">Triune Transformer</a></h3>
   <p><i>An experimental language-model architecture designed for dynamic compute exit routing, gated linear attention, and memory-efficient training.</i></p>
 </div>
 
-* ⚡ **Gated Linear Attention (GLA)**: High-efficiency linear attention with ELU+1 feature maps and RoPE.
+* ⚡ **Gated Linear Attention (GLA)**: $O(N)$ linear-time attention with data-dependent decay gates and RoPE.
 * 🧠 **3-Tier Adaptive Exits (Reflex / Limbic / Cortex)**: Dynamic token routing exiting early at layer 6 (Reflex), layer 16 (Limbic), or full depth 24 (Cortex).
 * 🔀 **Mixture-of-Experts (MoE)**: Top-$K$ routing with shared expert baselines and centroid-based routing state updates.
-* 🎛️ **Centroid-Steered GaLore Optimizer**: Low-rank subspace gradient projection with parameter steering.
-* 🚀 **Hardware Accelerated**: Native PyTorch AMP, Transformer Engine, and Blackwell NVFP4 block scaling support.
+* 🎛️ **3-Tier Partitioned Optimizer**: Muon (2D attention/shared linear projections), CentroidSteer (SVD projections + centroid steering for MoE experts), and AdamW (1D vectors/norms/embeddings).
+* 💾 **Layer-Streaming Runtime**: On-demand layer transfer and optimizer state migration, enabling training of 2.5B+ models under 350 MB peak VRAM.
+* 🚀 **Hardware Accelerated**: Native PyTorch AMP, Native FP8 (`float8_e4m3fn`) execution with dynamic quantization, and Blackwell NVFP4 block scaling support.
 
 ---
 
@@ -47,8 +48,8 @@ I'm **Yasho4867**. I design and build **high-performance AI systems, custom mode
 | :--- | :--- |
 | **Languages** | `Python` `C++` `CUDA` `Bash` |
 | **Frameworks** | `PyTorch` `Transformer Engine` `Triton` `HuggingFace` |
-| **Optimization & Systems** | `GaLore` `BitsAndBytes` `W&B` `Git` `Linux / WSL2` |
-| **Hardware Targets** | `NVIDIA CUDA` `Tensor Cores` `Blackwell SM100+` `Hopper SM90` |
+| **Optimization & Systems** | `Muon` `CentroidSteer` `GaLore` `BitsAndBytes` `W&B` `Git` `Linux / WSL2` |
+| **Hardware Targets** | `NVIDIA CUDA` `Tensor Cores` `Blackwell SM100+` `Hopper SM90` `Ada Lovelace SM89` |
 
 <br/>
 
@@ -67,13 +68,13 @@ I'm **Yasho4867**. I design and build **high-performance AI systems, custom mode
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yasho4867&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasho4867&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Yasho4867&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Yasho4867&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </div>
 
 <div align="center">
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yasho4867&theme=tokyonight&hide_border=true" width="97%" />
+  <img src="https://streak-stats.demolab.com/?user=Yasho4867&theme=tokyonight&hide_border=true" width="97%" />
 </div>
 
 ---
