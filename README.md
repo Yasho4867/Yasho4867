@@ -1,6 +1,6 @@
 ## Yash Bharadwaj
 
-**Founder & ML Systems Engineer at [Lucid Machines](https://lucidmachines.co)** · Low-Rank MoE Optimization · Sub-Quadratic Attention · GPU Kernel Engineering · Unified AI Systems
+**ML Systems Engineer & Independent Researcher · Creator of [Lucid Machines](https://lucidmachines.co)** · Low-Rank MoE Optimization · Sub-Quadratic Attention · GPU Kernel Engineering
 
 [![Website](https://img.shields.io/badge/Lucid_Machines-lucidmachines.co-111111?style=flat-square)](https://lucidmachines.co)
 [![Aksa Optimizer](https://img.shields.io/badge/Aksa-lucid--machines%2Faksa-d99b76?style=flat-square)](https://github.com/lucid-machines/aksa)
